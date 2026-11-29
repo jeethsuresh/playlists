@@ -1,0 +1,73 @@
+{
+  "name": "Playlist Mashup",
+  "category": "Music & shared listening",
+  "headline": "One playlist. More possibilities.",
+  "description": "Build a collaborative playlist across Spotify and YouTube. Edit together in real time and enable synchronized playback when your setup supports it.",
+  "platforms": [
+    "Web",
+    "Self-hosted service"
+  ],
+  "features": [
+    [
+      "Cross-vendor playlists",
+      "Bring Spotify and YouTube tracks into a collaborative playlist."
+    ],
+    [
+      "Edit together",
+      "Shared playlist changes appear in real time for connected participants."
+    ],
+    [
+      "Optional synced playback",
+      "Coordinate listening across participants with playback support from the configured providers."
+    ],
+    [
+      "Run your own service",
+      "The repository includes Docker build, test and deployment scripts, with an administrator-controlled account flow."
+    ]
+  ],
+  "connections": [
+    [
+      "Spotify API / authorization",
+      "Connect a Spotify application and account; full playback requires Premium."
+    ],
+    [
+      "YouTube",
+      "Playlist items and supported playback from the second provider."
+    ],
+    [
+      "Realtime web transport",
+      "Connected clients exchange collaborative playlist changes."
+    ]
+  ],
+  "note": "Provider credentials and callback configuration are required for a self-hosted deployment. Playback availability depends on the provider and account.",
+  "accent": "#b8e3bc",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "playlists",
+  "repository": "https://github.com/jeethsuresh/playlists",
+  "canonical": "https://jeethsuresh.github.io/playlists/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "e776a0dd370e43aafcc1c24724de8f170eb1acc1",
+  "store_listing": false,
+  "store_url": "https://apps.gravitas.cool",
+  "store_label": "Browse Bazaar",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}
