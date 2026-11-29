@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build a collaborative playlist across Spotify and YouTube. Edit together in real time and enable synchronized playback when your setup supports it.">
+  <meta name="theme-color" content="#101b24">
+  <meta property="og:title" content="Playlist Mashup · Gravitas">
+  <meta property="og:description" content="Build a collaborative playlist across Spotify and YouTube. Edit together in real time and enable synchronized playback when your setup supports it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jeethsuresh.github.io/playlists/">
+  <link rel="canonical" href="https://jeethsuresh.github.io/playlists/">
+  <link rel="stylesheet" href="./gravitas.css">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Playlist Mashup · Gravitas</title>
+</head>
+<body style="--accent:#b8e3bc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="brand" href="https://gravitas.cool"><span class="brand-mark" aria-hidden="true"></span>GRAVITAS</a>
+  <nav aria-label="Page"><a href="#capabilities">Capabilities</a><a href="#protocols">Protocols</a><a href="#downloads">Get Playlist Mashup</a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="project-title">
+    <div class="hero-copy"><p class="eyebrow">Music &amp; shared listening</p><h1 id="project-title">Playlist Mashup</h1><p class="headline">One playlist. More possibilities.</p><p class="lede">Build a collaborative playlist across Spotify and YouTube. Edit together in real time and enable synchronized playback when your setup supports it.</p><div class="actions"><a href="https://github.com/jeethsuresh/playlists/releases" class="button primary">GitHub Releases</a><a href="https://apps.gravitas.cool" class="button secondary">Browse Bazaar</a></div></div>
+    <div class="identity-panel"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="icon-stage"><span class="wordmark" aria-hidden="true">Pl</span></div><p>Music &amp; shared listening<span>Part of the Gravitas collection</span></p></div>
+  </section>
+  <div class="platform-band"><div class="wrap platforms"><span class="eyebrow">Available on</span><div><span>Web</span><span>Self-hosted service</span></div></div></div>
+  <section id="capabilities" class="section wrap" aria-labelledby="capability-title">
+    <div class="section-intro"><p class="eyebrow">What you can do</p><h2 id="capability-title">Built around<br>your everyday.</h2></div><div class="feature-grid"><article class="feature"><h3>Cross-vendor playlists</h3><p>Bring Spotify and YouTube tracks into a collaborative playlist.</p></article><article class="feature"><h3>Edit together</h3><p>Shared playlist changes appear in real time for connected participants.</p></article><article class="feature"><h3>Optional synced playback</h3><p>Coordinate listening across participants with playback support from the configured providers.</p></article><article class="feature"><h3>Run your own service</h3><p>The repository includes Docker build, test and deployment scripts, with an administrator-controlled account flow.</p></article></div>
+  </section>
+  <section class="note-section"><div class="wrap note"><span class="eyebrow">In practice</span><p>Provider credentials and callback configuration are required for a self-hosted deployment. Playback availability depends on the provider and account.</p></div></section>
+  <section id="protocols" class="section wrap protocol-section" aria-labelledby="protocol-title">
+    <div class="section-intro"><p class="eyebrow">For connected apps</p><h2 id="protocol-title">Protocols &<br>capabilities.</h2><p>How Playlist Mashup connects to the rest of your setup.</p></div>
+    <div class="protocol-content"><div class="registry-heading"><span class="tag">No provider declared</span><a href="./integration.json" class="">Integration manifest</a></div><h3>Protocol Capability Registry</h3><p>This project does not currently declare or register a provider protocol in the Gravitas Protocol Capability Registry. The interfaces below describe its own integrations; they are not PCR capabilities.</p><h3 class="connections-title">Project interfaces</h3><div class="table-scroll"><table><caption class="sr-only">Project interfaces and integrations</caption><tbody><tr><th scope="row">Spotify API / authorization</th><td>Connect a Spotify application and account; full playback requires Premium.</td></tr><tr><th scope="row">YouTube</th><td>Playlist items and supported playback from the second provider.</td></tr><tr><th scope="row">Realtime web transport</th><td>Connected clients exchange collaborative playlist changes.</td></tr></tbody></table></div><p class="fine"><a href="https://github.com/jeethsuresh/iam-server/blob/main/docs/protocol-registry.md" class="">Read the Gravitas PCR contract</a> · <a href="https://github.com/jeethsuresh/appstore/blob/main/protocols/appstore/1.0.0.json" class="">Authoritative appstore specification</a></p></div>
+  </section>
+  <section id="downloads" class="download-section"><div class="wrap"><p class="eyebrow">Make it yours</p><h2>Get Playlist Mashup.</h2><div class="download-grid"><article><h3>GitHub Releases</h3><p>Open GitHub Releases for published packages, version notes and checksums where supplied. Available assets vary by project and release.</p><a href="https://github.com/jeethsuresh/playlists/releases" class="button primary">View releases</a></article><article><h3>Bazaar</h3><p>Browse the Gravitas app collection. This project has no dedicated listing configured in the current Bazaar catalog.</p><a href="https://apps.gravitas.cool" class="button secondary">Browse Bazaar</a></article></div><a href="https://github.com/jeethsuresh/playlists" class="text-link">Explore the repository</a></div></section>
+  <section class="section wrap sources" aria-labelledby="source-title"><div><p class="eyebrow">From the source</p><h2 id="source-title">Details you can inspect.</h2><p>Capabilities reviewed on 2026-11-29, against repository revision <code>e776a0dd370e</code>.</p></div><div class="source-list"><a href="https://github.com/jeethsuresh/playlists/blob/e776a0dd370e43aafcc1c24724de8f170eb1acc1/README.md" class="source-link">README.md</a></div></section>
+</main>
+<footer class="wrap"><div><a class="brand" href="https://gravitas.cool">GRAVITAS</a><p>Explore more from the collection.</p></div><nav aria-label="Related projects"><a href="https://jeethsuresh.github.io/appstore/" class="related-link">Bazaar</a><a href="https://jeethsuresh.github.io/river/" class="related-link">River</a><a href="https://jeethsuresh.github.io/office/" class="related-link">Office</a><a href="https://jeethsuresh.github.io/spacetime/" class="related-link">Spacetime</a></nav><p class="footer-meta">Playlist Mashup · <a href="https://github.com/jeethsuresh/playlists" class="">Source</a> · <a href="https://apps.gravitas.cool" class="">App collection</a></p></footer>
+</body>
+</html>

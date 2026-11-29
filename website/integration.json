@@ -1,0 +1,26 @@
+{
+  "name": "Playlist Mashup",
+  "slug": "playlists",
+  "repository": "https://github.com/jeethsuresh/playlists",
+  "canonical": "https://jeethsuresh.github.io/playlists/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "e776a0dd370e43aafcc1c24724de8f170eb1acc1",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "Spotify API / authorization",
+      "Connect a Spotify application and account; full playback requires Premium."
+    ],
+    [
+      "YouTube",
+      "Playlist items and supported playback from the second provider."
+    ],
+    [
+      "Realtime web transport",
+      "Connected clients exchange collaborative playlist changes."
+    ]
+  ]
+}
