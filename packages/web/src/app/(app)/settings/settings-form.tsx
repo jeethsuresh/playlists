@@ -1,5 +1,6 @@
 "use client";
 
+import { version } from "../../../../package.json";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -94,6 +95,12 @@ export default function SettingsForm() {
           </p>
         )}
       </div>
+      <section className="mt-8">
+        <h3 className="text-sm font-medium text-zinc-300">Version</h3>
+        <p className="mt-1 text-sm text-zinc-400">
+          {version} · Released <time dateTime={process.env.RELEASE_DATE}>{process.env.RELEASE_DATE}</time>
+        </p>
+      </section>
     </div>
   );
 }
